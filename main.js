@@ -170,6 +170,7 @@ else {
       t.fromTo('.js-cord', { width: cw(x0) }, { width: cw(xn), duration: 10 }, 0).to('.js-cord', { width: '100%', duration: .8 }, 10);
       [10.417, 39.583, 68.75].forEach((x, i) => { t.from($$('.stop')[i], { scale: 0, duration: .4, ease: 'back.out(2)' }, at(x) + .15); i && t.from($$('.step')[i], { y: 70, opacity: 0, duration: 1.2, ease: 'power2.out' }, at(x) - 1.3); });
       t.fromTo('.js-ring', { scale: 1, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 1.2 }, at(10.417)).from('.js-slot', { scale: 0, duration: .6, ease: 'back.out(2)' }, at(39.583) + .5).from('.js-sms', { scale: .7, opacity: 0, transformOrigin: '0 100%', duration: .7, ease: 'back.out(1.8)' }, at(68.75) + .1).to('.i1', { scale: 0, duration: .25 }, 9.4).to('.i2', { scale: 1, duration: .3 }, 9.6).to('.ball', { backgroundColor: '#d6122c', duration: .3 }, 9.4).to({}, { duration: .6 });
+      t.progress(1).progress(0);
     } else {
       gsap.fromTo('.js-vcord', { height: '4%' }, { height: '100%', ease: 'none', scrollTrigger: { trigger: '.how', start: 'top 55%', end: 'bottom 75%', scrub: .4 } });
       gsap.from('.js-slot', { scale: 0, duration: .45, ease: 'back.out(2)', scrollTrigger: { trigger: '.slots', start: 'top 70%' } }); gsap.from('.js-sms', { scale: .7, opacity: 0, transformOrigin: '0 100%', duration: .5, ease: 'back.out(1.8)', scrollTrigger: { trigger: '.sms', start: 'top 75%' } });
@@ -180,6 +181,7 @@ else {
     const st = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.route', start: 'top 78%', end: desk ? 'bottom 96%' : 'bottom 88%', scrub: .5 } });
     st.fromTo(way, { strokeDasharray: len, strokeDashoffset: len * .82 }, { strokeDashoffset: 0, duration: 1 });
     [.12, .5, .92, .98].forEach((t, i) => st.from(stops[i], { scale: 0, duration: .14, ease: 'back.out(1.8)' }, t));
+    st.progress(1).progress(0); // puts every stop in its hidden start state before the first scroll
     // Pricing: lines draw once
     gsap.from('.lines .wv', { scaleX: 0, transformOrigin: '0 50%', duration: .6, stagger: .06, ease: 'power3.out', scrollTrigger: { trigger: '.plans', start: 'top 75%' } });
     // Finale: rings three times each time it comes into view, then waits
