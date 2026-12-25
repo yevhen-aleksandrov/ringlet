@@ -11,7 +11,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:400 var(--t-body)/1.45 Gabarito,system-ui,sans-serif;color:var(--wine);background:var(--pink);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}ul,ol{list-style:none}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;text-align:inherit}fieldset{border:0;min-width:0}
 svg{width:calc(20*var(--u));height:calc(20*var(--u));fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;flex:none}
-h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1;text-wrap:balance}h1{font-size:var(--t-hero);letter-spacing:-.04em;line-height:.9}h2{font-size:var(--t-h2)}h3{font-size:calc(22*var(--u))}.big{font-size:var(--t-big);letter-spacing:-.035em;line-height:.95}p{text-wrap:pretty}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1;text-wrap:balance}h1{font-size:var(--t-hero);letter-spacing:-.04em;line-height:.9}h2{font-size:var(--t-h2)}h3{font-size:calc(22*var(--u))}.big{font-size:var(--t-big);letter-spacing:-.035em;line-height:.95}p{text-wrap:pretty}.demo .head p{text-wrap:balance}
 .wrap{width:min(calc(1280*var(--u)),100% - 40px);margin-inline:auto;position:relative;z-index:2}
 section{position:relative;overflow:hidden;padding:64px 0}
 .lead{font-size:var(--t-lead);line-height:1.4}.fine,.hint{font-size:var(--t-s);line-height:1.4;color:var(--mute)}small{font-size:var(--t-s);font-weight:500;color:var(--mute)}
